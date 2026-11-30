@@ -2,7 +2,7 @@
 <!-- Source for Muhammad_Ashir_CV.pdf (public web version: phone number omitted).
      Every claim here is traceable to the papers, transcripts, or certificates; keep it that way.
      Regenerate: msedge --headless --no-pdf-header-footer --print-to-pdf=Muhammad_Ashir_CV.pdf cv/cv.html
-     Application copy: replace <!--PHONE--> with " | <phone>" in a temporary copy before printing (never commit the number). -->
+     Application copy: in a temporary copy, replace the PHONE placeholder comment in the contact line with " | <phone>" before printing (never commit the number). -->
 <html lang="en">
 <head>
 <meta charset="UTF-8">
@@ -27,25 +27,35 @@
   .entry { break-inside: avoid; margin-bottom: 5px; }
   .muted { color: #555; }
   .kv b { display: inline-block; min-width: 0; }
+  .head { display: flex; align-items: center; gap: 16px; margin-bottom: 8px; }
+  .head img { width: 0.95in; height: 0.95in; object-fit: cover; object-position: top; border-radius: 6px; flex-shrink: 0; }
+  .head h1, .head .tagline, .head .contact { text-align: left; }
+  .avail { display: inline-block; margin-top: 3px; padding: 1px 8px; border-radius: 10px; background: #e8f5ee; border: 1px solid #b7e1c8; color: #14532d; font-size: 8.8pt; font-weight: 600; }
 </style>
 </head>
 <body>
-<h1>MUHAMMAD ASHIR</h1>
-<div class="tagline">Efficient Machine Learning &middot; Systems for AI &middot; Multimodal Foundation Models &middot; Embodied Perception</div>
-<div class="contact">
-  ashirmushtaq1234@gmail.com<!--PHONE--> | Morioka, Iwate, Japan |
-  <a href="https://ashir30.github.io/Personal_Academic_Profile/">ashir30.github.io/Personal_Academic_Profile</a> |
-  <a href="https://github.com/Ashir30">github.com/Ashir30</a> | ORCID 0009-0003-3220-7874
+<div class="head">
+  <img src="../profile.jpg" alt="Muhammad Ashir">
+  <div>
+    <h1>MUHAMMAD ASHIR</h1>
+    <div class="tagline">Machine Learning &middot; Deep Learning &middot; Vision-Language Models &middot; Efficient AI</div>
+    <div class="contact">
+      ashirmushtaq1234@gmail.com<!--PHONE--> | Morioka, Iwate, Japan |
+      <a href="https://ashir30.github.io/Personal_Academic_Profile/">ashir30.github.io/Personal_Academic_Profile</a> |
+      <a href="https://github.com/Ashir30">github.com/Ashir30</a> | ORCID 0009-0003-3220-7874
+    </div>
+    <span class="avail">Available to start a Ph.D.: spring or fall 2027 (M.S. completes March 2027)</span>
+  </div>
 </div>
 
 <div class="entry">
 <h2>Research Interests</h2>
-<p>I study how to make large multimodal models run where they are needed: on small, distributed, resource-constrained hardware. My work so far combines Mixture-of-Experts design, quantization, and distributed edge inference for vision-language models, measured on real single-board-computer clusters. For my Ph.D. I am interested in:</p>
+<p>I work in machine learning and deep learning, mainly on vision-language models and on making them efficient enough for low-cost hardware. For my Ph.D. I am open to projects across AI, ML and DL, especially:</p>
 <ul>
-  <li><b>Efficient multimodal foundation models</b> &mdash; sparse Mixture-of-Experts, routing, parameter-efficient adaptation, knowledge distillation.</li>
-  <li><b>Systems for ML</b> &mdash; distributed and decentralized inference across heterogeneous edge devices; memory, communication, and scheduling bottlenecks.</li>
-  <li><b>Model compression</b> &mdash; low-bit quantization for vision-language models, especially for cross-attention and vision tokens.</li>
-  <li><b>Embodied AI</b> &mdash; efficient vision-language perception for robots operating in degraded or hazardous environments.</li>
+  <li><b>Multimodal and vision-language models</b> &mdash; reliability and hallucination, captioning, instruction following.</li>
+  <li><b>Efficient machine learning</b> &mdash; Mixture-of-Experts, quantization, knowledge distillation, model compression.</li>
+  <li><b>Explainability and uncertainty</b> &mdash; understanding when and why models fail, and when their outputs can be trusted.</li>
+  <li><b>ML systems, edge AI and embodied perception</b> &mdash; distributed inference; perception for robots in degraded environments.</li>
 </ul>
 </div>
 
@@ -53,7 +63,8 @@
 <div class="entry">
   <div class="row"><b>M.S. in Software and Information Science (AI Course)</b><span class="date">Apr 2025 – Mar 2027 (expected)</span></div>
   <div class="inst">Iwate Prefectural University, Graduate School of Software and Information Science — Iwate, Japan</div>
-  <p>Thesis: <i>Optimization and Implementation of Vision-Language Models on Single-Board Computer Clusters</i>. Advisors: Prof. Hirokazu Madokoro, Prof. Stephanie Nix.</p>
+  <p><b>Thesis:</b> <i>Optimization and Implementation of a Vision-Language Model on a Single-Board Computer Cluster</i> (Nov. 2026)</p>
+  <p>Advisors: Prof. Hirokazu Madokoro (supervisor), Prof. Stephanie Nix.</p>
   <p>CGPA 3.71 / 4.00 (converted from official Japanese grades, credit-weighted; Excellent/Very Good &rarr; A, Good &rarr; B). Fully funded by the MEXT Japanese Government Scholarship.</p>
   <p class="muted">Coursework: Machine Intelligence; Machine Learning and Applications; Brain Information Processing; Time Series Modeling and Prediction; Discrete System Simulation; Computational Mechanics; Sensing; HCI and Sensing.</p>
 </div>
@@ -66,7 +77,7 @@
 
 <h2>Publications</h2>
 <ul>
-  <li>[J1] <b>M. Ashir</b>, H. Madokoro, and S. Nix. “Lightweight Edge AI for Vision-Language Models: A Mixture of Tiny Experts Approach for Distributed Inference on Single Board Computer Clusters.” <i>Manuscript in preparation for IEEE Access</i>, target submission Nov. 2026.</li>
+  <li>[J1] <b>M. Ashir</b>, H. Madokoro, and S. Nix. “Lightweight Edge AI for Vision-Language Models: A Mixture of Tiny Experts Approach for Distributed Inference on Single Board Computer Clusters.” <i>Manuscript in preparation for IEEE Access.</i></li>
   <li>[C2] <b>M. Ashir</b>, H. Madokoro, and S. Nix. “Mixture of Tiny Experts for Resource-Constrained Vision–Language Models on Single-Board Computer Clusters.” In <i>Proc. 12th International Conference on Computing and Artificial Intelligence (ICCAI 2026)</i>, ACM, Okinawa, Japan, Apr. 2026. <b>Best Presentation Award</b>; reviewers rated the work highly innovative.</li>
   <li>[C1] <b>M. Ashir</b>, H. Madokoro, and S. Nix. “Optimization and Implementation of Qwen-VL on Single Board Cluster Computers.” In <i>Proc. 26th SICE System Integration Division Annual Conference (SI2025)</i>, Hiroshima, Japan, pp. 203–204, Dec. 2025. <b>SI2025 Outstanding Presentation Award</b>.</li>
 </ul>
@@ -79,9 +90,9 @@
 <div class="proj">MoTE-VLM: a fully GPU-free vision-language model on a Raspberry Pi cluster [J1]</div>
 <ul>
   <li>Designed and trained a 206M-parameter VLM (frozen MobileNetV3-Small encoder with 49 spatial tokens, 12 transformer blocks, hash-routed Mixture of Tiny Experts) whose entire inference runs CPU-only on a four-node Raspberry Pi 5 cluster, one expert per node.</li>
-  <li>Two-stage training: caption alignment on COCO, then instruction tuning on answers distilled from a Qwen3-VL teacher. Reached <b>25.4 BLEU-4 / 70.4 CIDEr</b> on held-out COCO val2017 with no GPU at inference.</li>
-  <li>Ran controlled studies: a parameter-free hash router outperformed a learned router (70.4 vs. 45.7 CIDEr; the learned router collapsed onto one or two experts), and an iso-compute dense baseline matched the mixture's quality (paired bootstrap), showing that the mixture's value is memory partitioning rather than accuracy.</li>
-  <li>Characterized deployment trade-offs: INT8 post-training quantization made the model 2.7&times; smaller (309 MB) but only 1.1&times; faster on the Pi CPU (vs. 4.0&times; on x86); without a GPU, latency rose from 392 ms (1 node) to 630 ms (4 nodes), so distribution buys memory, not speed.</li>
+  <li>Two-stage training: caption alignment on COCO, reaching <b>25.4 BLEU-4 / 70.4 CIDEr</b> on held-out COCO val2017 with no GPU at inference, then instruction tuning on answers distilled from a Qwen3-VL teacher. Key-value cached decoding generates captions 1.9&ndash;3.9&times; faster at a cost of 1.0 CIDEr.</li>
+  <li>Ran controlled studies: a parameter-free hash router outperformed a learned router (70.4 vs. 45.7 CIDEr; the learned router collapsed onto one or two experts), and both a 93M non-MoE model with the same per-token compute and a dense MoE using all experts matched the mixture's quality (paired bootstrap), so at this scale the simpler non-MoE model is the better design.</li>
+  <li>Characterized deployment trade-offs: INT8 post-training quantization made the model 2.7&times; smaller (309 MB) but only 1.1&times; faster on the Pi CPU (vs. 4.0&times; on x86); without a GPU, latency rose from 392 ms (1 node) to 630 ms (4 nodes); parallel dispatch cut network time about threefold but still did not beat one board (3.1 W idle, 9.6 W under inference).</li>
 </ul>
 </div>
 
@@ -116,6 +127,7 @@
 <p class="kv"><b>Programming:</b> Python, C++, Bash</p>
 <p class="kv"><b>ML:</b> PyTorch, Hugging Face Transformers; vision-language models (Qwen2.5-VL, Qwen3-VL); Mixture-of-Experts (learned and hash routing, load balancing); quantization (BitsAndBytes, INT8 post-training); knowledge distillation</p>
 <p class="kv"><b>Systems:</b> Raspberry Pi 5 clusters, TCP socket-based distributed inference, Linux administration, latency and memory profiling</p>
+<p class="kv"><b>Evaluation:</b> COCO captioning metrics (BLEU, METEOR, ROUGE-L, CIDEr), controlled ablations, paired bootstrap significance tests</p>
 <p class="kv"><b>Tools:</b> Git/GitHub, LaTeX (IEEEtran, ACM sigconf)</p>
 </div>
 
