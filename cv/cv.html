@@ -24,6 +24,7 @@
   ul { margin: 1px 0 5px; padding-left: 18px; }
   li { margin-bottom: 2px; break-inside: avoid; }
   .proj { break-after: avoid; }
+  .project { break-inside: avoid; }
   .entry { break-inside: avoid; margin-bottom: 5px; }
   .muted { color: #555; }
   .kv b { display: inline-block; min-width: 0; }
@@ -50,7 +51,13 @@
 
 <div class="entry">
 <h2>Research Interests</h2>
-<p>Vision-language models &middot; efficient ML (Mixture-of-Experts, quantization, distillation) &middot; reliability and explainability of multimodal models &middot; ML systems and edge AI.</p>
+<p>My research focuses on making deep learning models, especially vision-language models, efficient, reliable and deployable under real-world constraints. I am open to Ph.D. projects across AI and machine learning, including:</p>
+<ul>
+  <li><b>Multimodal and vision-language models</b> &mdash; training, evaluation, captioning and instruction following.</li>
+  <li><b>Efficient deep learning</b> &mdash; Mixture-of-Experts, quantization, knowledge distillation, hardware-aware model design.</li>
+  <li><b>Trustworthy AI</b> &mdash; explainability, uncertainty, and rigorous evaluation of model behaviour.</li>
+  <li><b>ML systems and edge AI</b> &mdash; distributed inference, and latency- and energy-aware deployment on resource-constrained hardware.</li>
+</ul>
 </div>
 
 <h2>Education</h2>
@@ -83,10 +90,10 @@
 </ul>
 </div>
 
+<div class="project">
 <h2>Research Experience</h2>
 <div class="row"><b>Graduate Researcher, Madokoro &amp; Nix Laboratory, Iwate Prefectural University</b><span class="date">Sep 2024 – Present</span></div>
 
-<div class="project">
 <div class="proj">MoTE-VLM: a GPU-free vision-language model on a Raspberry Pi cluster [J1]</div>
 <ul>
   <li>Built a 206M-parameter VLM (MobileNetV3 encoder, transformer with a mixture of tiny experts) that runs entirely on CPU across a four-node Raspberry Pi 5 cluster.</li>
