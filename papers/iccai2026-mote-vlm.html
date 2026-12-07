@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mixture of Tiny Experts for Resource-Constrained Vision-Language Models on Single Board Computer Clusters | Muhammad Ashir</title>
+  <meta name="description" content="ICCAI 2026 (ACM) paper by Muhammad Ashir, Hirokazu Madokoro and Stephanie Nix: MoTE-VLM, a Mixture of Tiny Experts architecture for efficient vision-language model inference on Raspberry Pi 5 clusters. Best Presentation Award.">
+  <meta name="author" content="Muhammad Ashir">
+  <link rel="canonical" href="https://ashir30.github.io/Personal_Academic_Profile/papers/iccai2026-mote-vlm.html">
+
+  <!-- Google Scholar (Highwire Press) tags -->
+  <meta name="citation_title" content="Mixture of Tiny Experts for Resource-Constrained Vision-Language Models on Single Board Computer Clusters">
+  <meta name="citation_author" content="Ashir, Muhammad">
+  <meta name="citation_author_institution" content="Iwate Prefectural University">
+  <meta name="citation_author_orcid" content="0009-0003-3220-7874">
+  <meta name="citation_author" content="Madokoro, Hirokazu">
+  <meta name="citation_author_institution" content="Iwate Prefectural University">
+  <meta name="citation_author" content="Nix, Stephanie">
+  <meta name="citation_author_institution" content="Iwate Prefectural University">
+  <meta name="citation_publication_date" content="2026">
+  <meta name="citation_conference_title" content="Proceedings of the 2026 12th International Conference on Computing and Artificial Intelligence (ICCAI 2026)">
+  <meta name="citation_publisher" content="ACM">
+  <meta name="citation_firstpage" content="448">
+  <meta name="citation_lastpage" content="452">
+  <meta name="citation_doi" content="10.1145/3821244.3821315">
+  <meta name="citation_keywords" content="Vision-Language Models; Mixture of Experts; Edge AI; Single-Board Computers; Distributed Inference">
+  <meta name="citation_pdf_url" content="https://ashir30.github.io/Personal_Academic_Profile/papers/Ashir_ICCAI2026_MoTE-VLM.pdf">
+  <meta name="citation_abstract_html_url" content="https://ashir30.github.io/Personal_Academic_Profile/papers/iccai2026-mote-vlm.html">
+
+  <!-- Link previews -->
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="Mixture of Tiny Experts for Resource-Constrained Vision-Language Models on Single Board Computer Clusters">
+  <meta property="og:description" content="MoTE-VLM: efficient vision-language model inference on Raspberry Pi 5 clusters. ICCAI 2026 (ACM), Best Presentation Award.">
+  <meta property="og:url" content="https://ashir30.github.io/Personal_Academic_Profile/papers/iccai2026-mote-vlm.html">
+  <meta property="og:image" content="https://ashir30.github.io/Personal_Academic_Profile/og-image.jpg">
+  <meta name="twitter:card" content="summary">
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "ScholarlyArticle",
+    "headline": "Mixture of Tiny Experts for Resource-Constrained Vision-Language Models on Single Board Computer Clusters",
+    "name": "Mixture of Tiny Experts for Resource-Constrained Vision-Language Models on Single Board Computer Clusters",
+    "author": [
+      { "@type": "Person", "name": "Muhammad Ashir", "url": "https://ashir30.github.io/Personal_Academic_Profile/", "sameAs": "https://orcid.org/0009-0003-3220-7874", "affiliation": { "@type": "CollegeOrUniversity", "name": "Iwate Prefectural University" } },
+      { "@type": "Person", "name": "Hirokazu Madokoro", "sameAs": "https://orcid.org/0000-0001-5485-2928", "affiliation": { "@type": "CollegeOrUniversity", "name": "Iwate Prefectural University" } },
+      { "@type": "Person", "name": "Stephanie Nix", "affiliation": { "@type": "CollegeOrUniversity", "name": "Iwate Prefectural University" } }
+    ],
+    "datePublished": "2026-12-01",
+    "publisher": { "@type": "Organization", "name": "ACM" },
+    "isPartOf": { "@type": "Book", "name": "Proceedings of the 2026 12th International Conference on Computing and Artificial Intelligence (ICCAI 2026)" },
+    "pageStart": "448",
+    "pageEnd": "452",
+    "sameAs": "https://doi.org/10.1145/3821244.3821315",
+    "url": "https://ashir30.github.io/Personal_Academic_Profile/papers/iccai2026-mote-vlm.html",
+    "license": "https://creativecommons.org/licenses/by/4.0/",
+    "isAccessibleForFree": true,
+    "keywords": "Vision-Language Models, Mixture of Experts, Edge AI, Single-Board Computers, Distributed Inference"
+  }
+  </script>
+
+  <style>
+    * { box-sizing: border-box; }
+    body { margin: 0; font-family: system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif; color: #1e293b; background: #f8fafc; line-height: 1.6; }
+    .bar { height: 4px; background: linear-gradient(90deg, #6366f1, #0ea5e9, #2dd4bf); }
+    main { max-width: 820px; margin: 0 auto; padding: 28px 20px 48px; }
+    .back { font-size: 14px; color: #4338ca; text-decoration: none; }
+    .back:hover { text-decoration: underline; }
+    .card { background: #fff; border: 1px solid #e2e8f0; border-radius: 16px; padding: 28px; margin-top: 16px; box-shadow: 0 1px 2px rgba(0,0,0,.04); }
+    h1 { font-family: Georgia, "Times New Roman", serif; font-size: 26px; line-height: 1.3; color: #0f172a; margin: 0 0 12px; }
+    h2 { font-family: Georgia, "Times New Roman", serif; font-size: 18px; color: #0f172a; margin: 24px 0 8px; }
+    .authors { font-size: 16px; margin: 0; }
+    .authors b { color: #3730a3; }
+    .venue { color: #475569; font-size: 15px; margin: 4px 0 0; }
+    .badges { margin-top: 10px; display: flex; flex-wrap: wrap; gap: 8px; }
+    .badge { font-size: 12px; font-weight: 600; padding: 3px 10px; border-radius: 999px; border: 1px solid; }
+    .award { background: #fffbeb; color: #92400e; border-color: #fde68a; }
+    .oa { background: #ecfdf5; color: #065f46; border-color: #a7f3d0; }
+    .btns { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 20px; }
+    .btn { display: inline-block; padding: 8px 14px; border-radius: 8px; border: 1px solid #cbd5e1; background: #fff; color: #1e293b; text-decoration: none; font-size: 14px; font-weight: 500; }
+    .btn:hover { border-color: #6366f1; color: #4338ca; }
+    .btn.primary { background: #4338ca; color: #fff; border-color: #4338ca; }
+    .btn.primary:hover { background: #3730a3; color: #fff; }
+    p.abstract { text-align: justify; margin: 0; }
+    .kw { color: #475569; font-size: 14px; }
+    pre { background: #0f172a; color: #e2e8f0; padding: 14px; border-radius: 8px; font-size: 12.5px; overflow-x: auto; white-space: pre-wrap; word-wrap: break-word; }
+    .note { font-size: 13px; color: #64748b; margin-top: 20px; }
+    .note a { color: #4338ca; }
+    footer { text-align: center; font-size: 13px; color: #64748b; margin-top: 24px; }
+    footer a { color: #4338ca; text-decoration: none; }
+  </style>
+</head>
+<body>
+  <div class="bar" aria-hidden="true"></div>
+  <main>
+    <a class="back" href="../">&larr; Muhammad Ashir, homepage</a>
+
+    <article class="card">
+      <h1>Mixture of Tiny Experts for Resource-Constrained Vision-Language Models on Single Board Computer Clusters</h1>
+      <p class="authors"><b>Muhammad Ashir</b>, Hirokazu Madokoro, Stephanie Nix</p>
+      <p class="venue">Iwate Prefectural University, Japan</p>
+      <p class="venue"><i>Proceedings of the 2026 12th International Conference on Computing and Artificial Intelligence (ICCAI 2026)</i>, Okinawa, Japan. ACM, pp. 448&ndash;452.<br>
+        DOI: <a href="https://doi.org/10.1145/3821244.3821315">10.1145/3821244.3821315</a></p>
+      <div class="badges">
+        <span class="badge award">Best Presentation Award, ICCAI 2026</span>
+        <span class="badge oa">Open Access &middot; CC BY 4.0</span>
+      </div>
+
+      <div class="btns">
+        <a class="btn primary" href="Ashir_ICCAI2026_MoTE-VLM.pdf">PDF (accepted version)</a>
+        <a class="btn" href="https://dl.acm.org/doi/10.1145/3821244.3821315">ACM Digital Library (published version)</a>
+        <a class="btn" href="https://github.com/Ashir30/Mixture-of-tinyexperts-on-single-board-cluster-computer-">Code</a>
+      </div>
+
+      <h2>Abstract</h2>
+      <p class="abstract">Deploying vision-language models (VLMs) on edge devices is challenging due to high computational and memory demands. In this paper, we propose MoTE-VLM, a Mixture of Tiny Experts architecture for efficient VLM inference on resource-constrained single-board computer (SBC) clusters, such as Raspberry Pi 5 systems. The proposed architecture dynamically routes tokens to lightweight expert modules, significantly reducing per-token computation while maintaining functional multimodal inference capability. Integrated with Qwen2.5-VL-3B and deployed across a 3-node Raspberry Pi cluster, our approach achieves 48.55 ms inference latency with 81% of time spent in computation rather than communication. Experimental results demonstrate balanced expert utilization, near-linear scalability (1.80&times; speedup with 3 nodes), and only 17% latency overhead compared to baseline execution (the original Qwen2.5-VL-3B model without MoTE). This work establishes the feasibility of distributed MoE-based VLMs on low-cost edge hardware.</p>
+
+      <h2>Keywords</h2>
+      <p class="kw">Vision-Language Models, Mixture of Experts, Edge AI, Single-Board Computers, Distributed Inference</p>
+
+      <h2>Cite</h2>
+      <pre>@inproceedings{ashir2026mote,
+  author    = {Ashir, Muhammad and Madokoro, Hirokazu and Nix, Stephanie},
+  title     = {Mixture of Tiny Experts for Resource-Constrained Vision-Language Models on Single Board Computer Clusters},
+  booktitle = {Proceedings of the 2026 12th International Conference on Computing and Artificial Intelligence},
+  series    = {ICCAI 2026},
+  address   = {Okinawa, Japan},
+  publisher = {ACM},
+  pages     = {448--452},
+  year      = {2026},
+  doi       = {10.1145/3821244.3821315}
+}</pre>
+
+      <p class="note">&copy; 2026 Copyright held by the owner/author(s). This work is licensed under a <a href="https://creativecommons.org/licenses/by/4.0/">Creative Commons Attribution 4.0 International License</a>. The definitive version is published in the ACM Digital Library at <a href="https://doi.org/10.1145/3821244.3821315">https://doi.org/10.1145/3821244.3821315</a>.</p>
+    </article>
+
+    <footer><a href="../">ashir30.github.io/Personal_Academic_Profile</a></footer>
+  </main>
+</body>
+</html>
